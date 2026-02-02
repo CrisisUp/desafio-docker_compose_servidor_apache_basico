@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Dash - Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Network Status Monitor</h1>
+            <p>Servidor Apache via Docker</p>
+        </header>
+
+        <main class="grid-status">
+            <div class="card" id="servidor-1">
+                <h3>Servidor Web</h3>
+                <span class="status online">Online</span>
+            </div>
+            <div class="card" id="servidor-2">
+                <h3>Banco de Dados</h3>
+                <span class="status online">Online</span>
+            </div>
+            <div class="card" id="servidor-3">
+                <h3>API Gateway</h3>
+                <span class="status offline">Offline</span>
+            </div>
+        </main>
+
+        <button id="btn-refresh">Atualizar Status</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

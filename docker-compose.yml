@@ -1,0 +1,9 @@
+services:
+  web-server:
+    image: httpd:latest
+    container_name: apache-container
+    ports:
+      - "127.0.0.1:8080:80"  # Força o bind apenas no IPv4 local
+    volumes:
+      - ./public-html:/usr/local/apache2/htdocs/
+    restart: always
